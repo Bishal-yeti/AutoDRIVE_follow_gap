@@ -1,0 +1,20 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# C++ / CMake build files
+*.o
+*.so
+*.a
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
